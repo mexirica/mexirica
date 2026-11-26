@@ -1,17 +1,40 @@
 # Hi devs <img align="left" width="30" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" alt="Programming animation" />
 
-I'm just a guy who likes programming 
+Just building things and figuring out how they work.
 
 ## About me
 
-```csharp
-public class Rodrigo : IBackendDev {
- public readonly string Name {get;} = "Rodrigo Brás Mecheri";
- public string Focus {get;} = "Back-end";
+```go
+package main
 
- public string PrimarySkillset {get; set;} = "C#/.NET";
- public List<string> Languages {get; set; } = ["C#", "Go"];
+type Rodrigo struct {
+    Role      string
+    Languages []string
+    Interests []string
+    Projects  []string
+}
 
+func main() {
+    me := Rodrigo{
+        Role:      "Backend Engineer",
+        Languages: []string{"C#", "Go"},
+        Interests: []string{
+            "Open Source",
+            "Linux",
+            "Backend Engineering",
+            "Storage Systems",
+            "Observability",
+        },
+    }
+
+    for {
+        build()
+        experiment()
+        breakThings()
+        figureOutWhy()
+        learn()
+        repeat()
+    }
 }
 ```
 
