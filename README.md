@@ -1,6 +1,6 @@
 # Hi devs <img align="left" width="30" src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" alt="Programming animation" />
 
-Just building things and figuring out how they work.
+Building things, breaking things, and figuring out why.
 
 ## About me
 
@@ -11,7 +11,6 @@ type Rodrigo struct {
     Role      string
     Languages []string
     Interests []string
-    Projects  []string
 }
 
 func main() {
@@ -21,24 +20,23 @@ func main() {
         Interests: []string{
             "Open Source",
             "Linux",
-            "Backend Engineering",
             "Storage Systems",
             "Observability",
+            "Distributed Systems",
         },
     }
 
     for {
-        build()
-        experiment()
-        breakThings()
-        figureOutWhy()
-        learn()
-        repeat()
+        me.build()
+        me.experiment()
+        me.breakThings()
+        me.figureOutWhy()
+        me.repeat()
     }
 }
 ```
 
-## Skills
+## Tech Stack
 
 <code><img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%23.png"></code>
 <code><img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/go.png"></code>
